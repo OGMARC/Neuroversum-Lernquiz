@@ -1,0 +1,641 @@
+{
+  "format": "neuroversum-questions",
+  "schemaVersion": "1.0",
+  "publishedAt": "2026-12-18",
+  "release": "1.1.1",
+  "questions": [
+    {
+      "recordId": "frage-mxq50nlw-z1nquobd",
+      "versionId": "frage-mxq50nlw-z1nquobd:entwurf-2",
+      "centerId": "handeln-steuern-kommunizieren",
+      "centerName": "Handeln, Steuern und Kommunizieren",
+      "topicId": "adhs",
+      "topicName": "ADHS",
+      "type": "single_choice",
+      "question": "Welche Beobachtungen veranschaulichen alle drei Symptombereiche einer hyperkinetischen Störung nach den ICD-10-Forschungskriterien der WHO (F90)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ein Kind macht häufig Flüchtigkeitsfehler, läuft während der Stillarbeit wiederholt im Raum umher und bleibt nach Enttäuschungen lange verärgert.",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "Ein Kind vergisst häufig Absprachen im Alltag, unterbricht oft Gespräche und lässt häufig Dinge fallen.",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "Ein Kind verliert häufig benötigte Materialien, zappelt oft auf dem Stuhl und platzt mit Antworten heraus, bevor die Frage zu Ende gestellt ist.",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "text": "Ein Kind läuft häufig in Situationen umher, in denen das unpassend ist, kann bei Gruppenspielen schwer abwarten und widersetzt sich häufig Anweisungen.",
+          "correct": false
+        }
+      ],
+      "modelAnswer": "",
+      "alternativeAnswers": "",
+      "explanation": "Häufiges Verlieren benötigter Dinge veranschaulicht Unaufmerksamkeit. Häufiges Zappeln veranschaulicht Hyperaktivität. Mit Antworten herauszuplatzen, bevor die Frage zu Ende gestellt ist, veranschaulicht Impulsivität. Länger anhaltender Ärger nach einer Enttäuschung gehört nicht zu den Impulsivitätsmerkmalen unter G3. Für eine Diagnose müssen weitere Kriterien erfüllt sein.",
+      "source": "WHO (1993), ICD-10-Forschungskriterien, F90, G1–G3, S. 155–156",
+      "tags": [
+        "ADHS",
+        "ICD-10",
+        "Störungsbilder",
+        "Krankheitsbilder"
+      ]
+    },
+    {
+      "recordId": "np-z2-gedaechtnis-im-alter-01",
+      "versionId": "np-z2-gedaechtnis-im-alter-01:original",
+      "centerId": "lernen-erinnern",
+      "centerName": "Lernen und Erinnern",
+      "topicId": "mci-demenz",
+      "topicName": "MCI und Demenz",
+      "type": "open",
+      "question": "Eine 74-jährige Schneiderin braucht länger, um die Bedienung einer neuen Nähmaschine zu erlernen. Aus ihrer Berufserfahrung kann sie weiterhin sicher beurteilen, welcher Stoff sich für verschiedene Kleidungsstücke eignet. Welche Form der Intelligenz zeigt sich darin, dass sie ihr erworbenes Fachwissen gezielt einsetzt?",
+      "options": [],
+      "modelAnswer": "Kristalline Intelligenz",
+      "alternativeAnswers": "Kristallisierte Intelligenz\nKristalline Fähigkeiten",
+      "explanation": "Kristalline Intelligenz umfasst Wissen und Fähigkeiten, die durch Lernen und Erfahrung erworben wurden. Sie bleibt im Alter häufig gut erhalten und kann dabei helfen, Anforderungen zu bewältigen, bei denen die Verarbeitung neuer Informationen mehr Zeit braucht.",
+      "source": "Bereitgestellter Unterrichtstext „Veränderte Gedächtnisleistungen im Alter“ | Andrew Kirk, Cognition in Normal Aging – A Brief Review, Can J Neurol Sci 51 (2024), 157–160, doi:10.1017/cjn.2023.259",
+      "tags": [
+        "Kognitives Altern",
+        "Kristalline Intelligenz",
+        "Erfahrungswissen"
+      ]
+    },
+    {
+      "recordId": "np-z2-gedaechtnis-im-alter-02",
+      "versionId": "np-z2-gedaechtnis-im-alter-02:entwurf-1",
+      "centerId": "lernen-erinnern",
+      "centerName": "Lernen und Erinnern",
+      "topicId": "mci-demenz",
+      "topicName": "MCI und Demenz",
+      "type": "single_choice",
+      "question": "Bei welcher Aufgabe müssen gehörte Zahlen schon während des Zuhörens nach einer Regel verarbeitet und Zwischenergebnisse im Kopf behalten werden?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Eine kurze Folge gehörter Zahlen unmittelbar nach der letzten Zahl in derselben Reihenfolge laut wiederholen.",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "Mit der ersten Zahl beginnen und jede weitere nur addieren, wenn sie kleiner ist als die unmittelbar zuvor gehörte Zahl.",
+          "correct": true
+        },
+        {
+          "key": "C",
+          "text": "Eine einzelne gehörte Zahl bis zu einem vereinbarten Signal im Kopf behalten und dann laut nennen.",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "text": "Nach einer kurzen Pause aus zwei vorgelesenen Zahlen diejenige auswählen, die in der vorherigen Folge vorkam.",
+          "correct": false
+        }
+      ],
+      "modelAnswer": "",
+      "alternativeAnswers": "",
+      "explanation": "Beim Wiederholen einer Zahlenfolge steht das Behalten der Reihenfolge im Vordergrund. Bei B muss die Person zusätzlich die laufende Summe und die zuletzt gehörte Zahl im Kopf behalten. Bei jeder neuen Zahl entscheidet sie, ob sie die Summe aktualisiert. Auch eine Zahl, die sie überspringt, muss sie sich für den nächsten Vergleich merken. Solche kombinierten Anforderungen können bei typischen Altersveränderungen schwerer fallen.",
+      "source": "Bereitgestellter Unterrichtstext „Veränderte Gedächtnisleistungen im Alter“ | Institute of Medicine, Cognitive Aging: Progress in Understanding and Opportunities for Action (2015), Kap. 2, https://www.ncbi.nlm.nih.gov/books/NBK316201/",
+      "tags": [
+        "Kognitives Altern",
+        "Arbeitsgedächtnis",
+        "Informationsverarbeitung"
+      ]
+    },
+    {
+      "recordId": "np-z2-gedaechtnis-im-alter-04",
+      "versionId": "np-z2-gedaechtnis-im-alter-04:original",
+      "centerId": "lernen-erinnern",
+      "centerName": "Lernen und Erinnern",
+      "topicId": "mci-demenz",
+      "topicName": "MCI und Demenz",
+      "type": "single_choice",
+      "question": "Frau Yilmaz erklärt die Bedeutung eines Schachbegriffs, bindet routiniert ihre Schnürsenkel und erinnert sich daran, mit wem sie gestern Schach gespielt hat. Welche Gedächtnisleistungen zeigen sich in dieser Reihenfolge jeweils vor allem?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Semantisches Gedächtnis → episodisches Gedächtnis → prozedurales Gedächtnis",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "Prozedurales Gedächtnis → semantisches Gedächtnis → episodisches Gedächtnis",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "Episodisches Gedächtnis → prozedurales Gedächtnis → semantisches Gedächtnis",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "text": "Semantisches Gedächtnis → prozedurales Gedächtnis → episodisches Gedächtnis",
+          "correct": true
+        }
+      ],
+      "modelAnswer": "",
+      "alternativeAnswers": "",
+      "explanation": "Die Wortbedeutung gehört zum semantischen Wissen, das routinierte Schnürsenkelbinden zu den prozeduralen Fertigkeiten und die Erinnerung an die gestrige Partie zum episodischen Gedächtnis. Wortwissen und vertraute Fertigkeiten bleiben im Alter häufig vergleichsweise gut erhalten.",
+      "source": "Bereitgestellter Unterrichtstext „Veränderte Gedächtnisleistungen im Alter“ | Institute of Medicine, Cognitive Aging: Progress in Understanding and Opportunities for Action (2015), Kap. 2, https://www.ncbi.nlm.nih.gov/books/NBK316201/",
+      "tags": [
+        "Semantisches Gedächtnis",
+        "Prozedurales Gedächtnis",
+        "Episodisches Gedächtnis"
+      ]
+    },
+    {
+      "recordId": "np-z2-gedaechtnis-im-alter-05",
+      "versionId": "np-z2-gedaechtnis-im-alter-05:original",
+      "centerId": "lernen-erinnern",
+      "centerName": "Lernen und Erinnern",
+      "topicId": "mci-demenz",
+      "topicName": "MCI und Demenz",
+      "type": "single_choice",
+      "question": "Bei einer mündlichen Merkaufgabe fragt Herr Braun wiederholt nach, weil er einige Wörter akustisch kaum versteht. Später gibt er nur wenige Wörter wieder. Welcher nächste Schritt hilft am besten, seine Gedächtnisleistung einzuschätzen?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Zu einer Aufgabe wechseln, bei der Herr Braun gleichzeitig zwei Formen ertastet und beurteilt, ob sie gleich sind.",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "Mit Hinweisreizen prüfen, ob ihm die bereits vorgelesenen Wörter wieder einfallen.",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "Die Hörbedingungen klären und ein geeignetes Verfahren wählen, bei dem er die Testreize zuverlässig wahrnehmen kann.",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "text": "Den Wert mit der Altersnorm vergleichen und ihn bei einer Abweichung als Hinweis auf eine Gedächtnisstörung werten.",
+          "correct": false
+        }
+      ],
+      "modelAnswer": "",
+      "alternativeAnswers": "",
+      "explanation": "Für eine aussagekräftige Merkaufgabe muss Herr Braun die Testreize beim Lernen zuverlässig wahrnehmen können. Der Tastvergleich in A umgeht zwar die Höranforderung, erfasst aber vor allem die taktile Formunterscheidung. Hinweise oder ein Altersvergleich können im Nachhinein kaum klären, welche Wörter er überhaupt gehört hat.",
+      "source": "Bereitgestellter Unterrichtstext „Veränderte Gedächtnisleistungen im Alter“ | NICE, Dementia: assessment, management and support (NG97), Empfehlung 1.2.6, https://www.nice.org.uk/guidance/ng97/chapter/Recommendations",
+      "tags": [
+        "Gedächtnisbefundung",
+        "Hören",
+        "Sensorische Beeinträchtigung"
+      ]
+    },
+    {
+      "recordId": "np-z2-gedaechtnis-im-alter-06",
+      "versionId": "np-z2-gedaechtnis-im-alter-06:entwurf-1",
+      "centerId": "lernen-erinnern",
+      "centerName": "Lernen und Erinnern",
+      "topicId": "mci-demenz",
+      "topicName": "MCI und Demenz",
+      "type": "multiple_choice",
+      "question": "Welche Befunde passen zu einer leichten kognitiven Beeinträchtigung (Mild Cognitive Impairment, MCI)? Wähle alle zutreffenden Antworten.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Die Gedächtnisleistung hat nachweisbar stärker nachgelassen, als für das Alter zu erwarten wäre. Die Person regelt Termine und Finanzen weiterhin selbstständig und nutzt dafür häufiger Notizen.",
+          "correct": true
+        },
+        {
+          "key": "B",
+          "text": "Die Person erlebt ihr Gedächtnis als schlechter. Die Untersuchung zeigt altersentsprechende Leistungen, und der Alltag gelingt selbstständig.",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "Die Untersuchung zeigt eine über das Altersübliche hinausgehende Verschlechterung beim Planen mehrerer Handlungsschritte. Die Person organisiert ihre Einkäufe weiterhin selbst, verwendet dafür inzwischen aber eine Checkliste.",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "text": "Die kognitive Leistung hat deutlich nachgelassen. Wegen der kognitiven Veränderungen muss eine andere Person die Finanzen und die Medikamenteneinnahme übernehmen.",
+          "correct": false
+        }
+      ],
+      "modelAnswer": "",
+      "alternativeAnswers": "",
+      "explanation": "Bei MCI kann die objektivierbare Verschlechterung das Gedächtnis oder andere kognitive Bereiche betreffen, etwa die Handlungsplanung. In A und C bleibt die Person mithilfe eigener Strategien selbstständig. B beschreibt subjektive Beschwerden bei altersentsprechendem Befund. In D geht die Beeinträchtigung weiter: Andere müssen wichtige Alltagstätigkeiten übernehmen.",
+      "source": "Bereitgestellter Unterrichtstext „Veränderte Gedächtnisleistungen im Alter“ | DGPPN und DGN, S3-Leitlinie Demenzen, Version 6.1 (2026), Kap. 4.2, https://register.awmf.org/de/leitlinien/detail/038-013 | Albert et al., The diagnosis of mild cognitive impairment due to Alzheimer’s disease (2011), Abschn. 2.1, https://pmc.ncbi.nlm.nih.gov/articles/PMC3312027/",
+      "tags": [
+        "MCI",
+        "Differenzialdiagnostik",
+        "Alltagsselbstständigkeit"
+      ]
+    },
+    {
+      "recordId": "np-z2-gedaechtnis-im-alter-07",
+      "versionId": "np-z2-gedaechtnis-im-alter-07:entwurf-1",
+      "centerId": "lernen-erinnern",
+      "centerName": "Lernen und Erinnern",
+      "topicId": "mci-demenz",
+      "topicName": "MCI und Demenz",
+      "type": "single_choice",
+      "question": "Eine Klientin mit MCI fragt, was der Befund für ihr Risiko bedeutet, später eine Demenz zu entwickeln. Welche Aussage ist fachlich am treffendsten?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Das Risiko entspricht bei erhaltener Selbstständigkeit ungefähr dem Risiko gleichaltriger Menschen ohne MCI.",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "Aus dem aktuellen Gedächtnistest lässt sich der Zeitpunkt einer späteren Demenz recht zuverlässig abschätzen.",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "Das Risiko ist erhöht. Die kognitive Leistung kann sich im weiteren Verlauf verschlechtern, stabil bleiben oder sich verbessern.",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "text": "Das erhöhte Risiko betrifft vor allem Menschen, die bereits regelmäßig Hilfe bei der Alltagsbewältigung benötigen.",
+          "correct": false
+        }
+      ],
+      "modelAnswer": "",
+      "alternativeAnswers": "",
+      "explanation": "Bei Menschen mit MCI ist das Demenzrisiko im Durchschnitt erhöht. Die kognitive Leistung kann sich verschlechtern, stabil bleiben oder sich verbessern. Die Ursachenabklärung und wiederholte Untersuchungen helfen, das individuelle Risiko einzuordnen.",
+      "source": "Bereitgestellter Unterrichtstext „Veränderte Gedächtnisleistungen im Alter“ | DGPPN und DGN, S3-Leitlinie Demenzen, Version 6.1 (2026), Kap. 4.2, https://register.awmf.org/de/leitlinien/detail/038-013 | Salemme et al. (2025), The prognosis of mild cognitive impairment: A systematic review and meta-analysis, doi:10.1002/dad2.70074",
+      "tags": [
+        "MCI",
+        "Demenzrisiko",
+        "Verlauf"
+      ]
+    },
+    {
+      "recordId": "np-b1-01",
+      "versionId": "np-b1-01:entwurf-1",
+      "centerId": "wahrnehmen-orientieren",
+      "centerName": "Wahrnehmen und Orientieren",
+      "topicId": "aufmerksamkeit",
+      "topicName": "Aufmerksamkeit",
+      "type": "single_choice",
+      "question": "Ein Mitarbeiter im Nachtdienst eines Parkhauses überwacht die Ausfahrt auf einem Monitor. Nachts ist dort oft lange nichts los. Wenn die Schranke klemmt und ein Fahrzeug davor warten muss, soll er das bemerken und sich über die Sprechanlage melden. Welche Aufmerksamkeitsleistung ist besonders gefragt, um einen solchen Vorfall auch nach längerer ruhiger Zeit zu bemerken?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Geteilte Aufmerksamkeit",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "Phasische Alertness",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "Vigilanz",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "text": "Aufmerksamkeitswechsel",
+          "correct": false
+        }
+      ],
+      "modelAnswer": "",
+      "alternativeAnswers": "",
+      "explanation": "Vigilanz hilft, über längere Zeit auf seltene, schwer vorhersehbare Signale zu achten. Phasische Alertness beschreibt die kurzfristig erhöhte Reaktionsbereitschaft nach einem Hinweisreiz.",
+      "source": "Marc Weidner, Neuropsychologische Behandlungsverfahren in der Ergotherapie – Grundlagen, Stand August 2026, PDF-S. 38–41",
+      "tags": [
+        "Block 1",
+        "Vigilanz",
+        "Alertness"
+      ]
+    },
+    {
+      "recordId": "np-b1-02",
+      "versionId": "np-b1-02:entwurf-1",
+      "centerId": "wahrnehmen-orientieren",
+      "centerName": "Wahrnehmen und Orientieren",
+      "topicId": "aufmerksamkeit",
+      "topicName": "Aufmerksamkeit",
+      "type": "multiple_choice",
+      "question": "Welche Situationen sind fachlich passend zugeordnet? Wähle alle zutreffenden Antworten.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bei mehreren Gesprächen am Nebentisch der eigenen Gesprächspartnerin zuhören – selektive Aufmerksamkeit.",
+          "correct": true
+        },
+        {
+          "key": "B",
+          "text": "Abwechselnd einen Eintrag auf der Einkaufsliste lesen und anschließend das passende Produkt im Regal suchen – geteilte Aufmerksamkeit.",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "Einer mündlichen Anleitung folgen und gleichzeitig eine sich verändernde Anzeige im Blick behalten – geteilte Aufmerksamkeit.",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "text": "Beim Lesen durch ein unerwartetes Klirren zur Tür schauen – zielgeleitete Aufmerksamkeitslenkung (Top-down).",
+          "correct": false
+        }
+      ],
+      "modelAnswer": "",
+      "alternativeAnswers": "",
+      "explanation": "In A wird eine relevante Stimme gegenüber Störreizen bevorzugt. In C müssen zwei Informationsquellen gleichzeitig berücksichtigt werden. In B wechselt der Fokus zwischen zwei Anforderungen. In D zieht ein auffälliger Reiz die Aufmerksamkeit auf sich (Bottom-up).",
+      "source": "Marc Weidner, Neuropsychologische Behandlungsverfahren in der Ergotherapie – Grundlagen, Stand August 2026, PDF-S. 38–41",
+      "tags": [
+        "Block 1",
+        "Selektive Aufmerksamkeit",
+        "Geteilte Aufmerksamkeit",
+        "Aufmerksamkeitswechsel",
+        "Bottom-up"
+      ]
+    },
+    {
+      "recordId": "np-b1-03",
+      "versionId": "np-b1-03:original",
+      "centerId": "lernen-erinnern",
+      "centerName": "Lernen und Erinnern",
+      "topicId": "gedaechtnisfunktionen",
+      "topicName": "Gedächtnisfunktionen",
+      "type": "single_choice",
+      "question": "Ein Lernender kann sich zunächst nicht erinnern, welches Werkzeug die Lehrkraft am Vormittag gezeigt hat. Als seine Mitschülerin sagt: „Denk an die Vorführung am Werktisch“, fällt ihm das Werkzeug wieder ein. Welcher Gedächtnisprozess wurde durch den Hinweis unmittelbar unterstützt?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Die sensorische Aufnahme",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "Die Enkodierung",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "Die Konsolidierung",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "text": "Der Abruf",
+          "correct": true
+        }
+      ],
+      "modelAnswer": "",
+      "alternativeAnswers": "",
+      "explanation": "Der Hinweis auf den Ort der Vorführung stellt einen Bezug zur Lernsituation her und erleichtert den Zugriff auf den bereits gelernten Inhalt.",
+      "source": "Marc Weidner, Neuropsychologische Behandlungsverfahren in der Ergotherapie – Grundlagen, Stand August 2026, PDF-S. 43–48",
+      "tags": [
+        "Block 1",
+        "Abruf",
+        "Hinweisreize",
+        "Gedächtnisprozesse"
+      ]
+    },
+    {
+      "recordId": "np-b1-04",
+      "versionId": "np-b1-04:original",
+      "centerId": "lernen-erinnern",
+      "centerName": "Lernen und Erinnern",
+      "topicId": "gedaechtnisfunktionen",
+      "topicName": "Gedächtnisfunktionen",
+      "type": "open",
+      "question": "Am Abend nimmt sich Mara vor, am nächsten Morgen beim Verlassen der Wohnung einen Ordner mitzunehmen. Wie heißt die Gedächtnisleistung, die ihr hilft, sich beim Hinausgehen an diese Absicht zu erinnern?",
+      "options": [],
+      "modelAnswer": "Prospektives Gedächtnis",
+      "alternativeAnswers": "Prospektives Erinnern",
+      "explanation": "Das prospektive Gedächtnis hilft, eine frühere Absicht zu einem passenden Zeitpunkt oder bei einem bestimmten Ereignis wieder aufzugreifen. Hier ist das Verlassen der Wohnung der passende Moment.",
+      "source": "Marc Weidner, Neuropsychologische Behandlungsverfahren in der Ergotherapie – Grundlagen, Stand August 2026, PDF-S. 43",
+      "tags": [
+        "Block 1",
+        "Prospektives Gedächtnis",
+        "Gedächtnis im Alltag"
+      ]
+    },
+    {
+      "recordId": "np-b1-06",
+      "versionId": "np-b1-06:original",
+      "centerId": "wahrnehmen-orientieren",
+      "centerName": "Wahrnehmen und Orientieren",
+      "topicId": "visuelle-wahrnehmung",
+      "topicName": "Visuelle Wahrnehmung",
+      "type": "single_choice",
+      "question": "Ein Löffel auf einem leeren Tisch wird sofort erkannt. In einer Schublade mit übereinanderliegendem Besteck ist derselbe Löffel schwer auszumachen. Welche visuelle Leistung ist in der Schublade besonders gefordert?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Formkonstanz",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "Figur-Grund-Wahrnehmung",
+          "correct": true
+        },
+        {
+          "key": "C",
+          "text": "Visuomotorische Koordination",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "text": "Wahrnehmung räumlicher Beziehungen",
+          "correct": false
+        }
+      ],
+      "modelAnswer": "",
+      "alternativeAnswers": "",
+      "explanation": "Die Figur-Grund-Wahrnehmung hilft, einen gesuchten Gegenstand aus einem unübersichtlichen visuellen Hintergrund herauszulösen. Formkonstanz wäre besonders gefragt, wenn der Löffel etwa aus einer ungewohnten Perspektive wiedererkannt werden soll.",
+      "source": "Marc Weidner, Neuropsychologische Behandlungsverfahren in der Ergotherapie – Grundlagen, Stand August 2026, PDF-S. 52–53",
+      "tags": [
+        "Block 1",
+        "Figur-Grund-Wahrnehmung",
+        "Formkonstanz",
+        "Visuelle Wahrnehmung"
+      ]
+    },
+    {
+      "recordId": "np-b1-07",
+      "versionId": "np-b1-07:entwurf-1",
+      "centerId": "wahrnehmen-orientieren",
+      "centerName": "Wahrnehmen und Orientieren",
+      "topicId": "raeumliche-orientierung",
+      "topicName": "Räumliche Orientierung",
+      "type": "multiple_choice",
+      "question": "Welche Zuordnungen beschreiben die jeweils im Vordergrund stehende räumliche Leistung? Wähle alle zutreffenden Antworten.",
+      "options": [
+        {
+          "key": "A",
+          "text": "An zwei sichtbaren Regalfächern vergleichen, welches höher liegt – räumlich-perzeptiv.",
+          "correct": true
+        },
+        {
+          "key": "B",
+          "text": "Sich vorstellen, wie ein abgebildetes Bauteil nach einer Drehung aussehen würde – räumlich-konstruktiv.",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "Ein abgebildetes Muster mit farbigen Würfeln nachbauen – räumlich-konstruktiv.",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "text": "Sich ohne Blick auf einen Plan den Weg vom Schlafzimmer zur Haustür vorstellen – räumlich-kognitiv.",
+          "correct": true
+        },
+        {
+          "key": "E",
+          "text": "Auf einem Foto erkennen, welches von zwei Häusern weiter vorne steht – räumlich-kognitiv.",
+          "correct": false
+        },
+        {
+          "key": "F",
+          "text": "Beim Verpacken eines Buches das Papier so falten, dass es sich an dessen Ecken und Kanten anpasst – räumlich-perzeptiv.",
+          "correct": false
+        }
+      ],
+      "modelAnswer": "",
+      "alternativeAnswers": "",
+      "explanation": "In A und E werden sichtbare Lagebeziehungen beurteilt. In B und D werden räumliche Informationen gedanklich bearbeitet oder abgerufen. In C und F werden räumliche Informationen praktisch umgesetzt.",
+      "source": "Marc Weidner, Neuropsychologische Behandlungsverfahren in der Ergotherapie – Grundlagen, Stand August 2026, PDF-S. 54–56",
+      "tags": [
+        "Block 1",
+        "Räumlich-perzeptive Leistungen",
+        "Räumlich-kognitive Leistungen",
+        "Räumlich-konstruktive Leistungen"
+      ]
+    },
+    {
+      "recordId": "np-b1-09",
+      "versionId": "np-b1-09:original",
+      "centerId": "handeln-steuern-kommunizieren",
+      "centerName": "Handeln, Steuern und Kommunizieren",
+      "topicId": "exekutive-funktionen",
+      "topicName": "Exekutive Funktionen",
+      "type": "single_choice",
+      "question": "In einer Übung sortiert ein Lernender Karten zunächst nach Farbe. Auf ein Signal hin ordnet er dieselben Karten nach Form. Welche exekutive Kernfunktion ist für den Wechsel der Sortierregel besonders wichtig?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Inhibition einer spontanen Reaktion",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "Aktualisierung von Informationen im Arbeitsgedächtnis",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "Kognitive Flexibilität",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "text": "Initiierung einer beabsichtigten Handlung",
+          "correct": false
+        }
+      ],
+      "modelAnswer": "",
+      "alternativeAnswers": "",
+      "explanation": "Kognitive Flexibilität ermöglicht, von einer Anforderung oder Regel zu einer anderen zu wechseln. Die bisherige Reaktion zu hemmen und die neue Regel verfügbar zu halten unterstützt den Wechsel.",
+      "source": "Marc Weidner, Neuropsychologische Behandlungsverfahren in der Ergotherapie – Grundlagen, Stand August 2026, PDF-S. 57",
+      "tags": [
+        "Block 1",
+        "Kognitive Flexibilität",
+        "Exekutive Kernfunktionen",
+        "Inhibition"
+      ]
+    },
+    {
+      "recordId": "np-b1-12",
+      "versionId": "np-b1-12:entwurf-1",
+      "centerId": "wahrnehmen-orientieren",
+      "centerName": "Wahrnehmen und Orientieren",
+      "topicId": "orientierung",
+      "topicName": "Orientierung",
+      "type": "multiple_choice",
+      "question": "Frau Wagner nennt ihren Namen und weiß, dass sie in einer Ergotherapiepraxis ist. Sie hält den Vormittag für den späten Abend und glaubt, sie sei da, um jemanden abzuholen. Tatsächlich hat sie selbst einen Behandlungstermin. In welchen Orientierungsbereichen zeigen sich Hinweise auf Schwierigkeiten? Wähle alle zutreffenden Antworten.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Örtliche Orientierung",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "Situative Orientierung",
+          "correct": true
+        },
+        {
+          "key": "C",
+          "text": "Orientierung zur Person",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "text": "Zeitliche Orientierung",
+          "correct": true
+        }
+      ],
+      "modelAnswer": "",
+      "alternativeAnswers": "",
+      "explanation": "Die falsche Einordnung der Tageszeit betrifft die zeitliche Orientierung. Die falsche Einschätzung, weshalb sie in der Praxis ist, betrifft die situative Orientierung.",
+      "source": "Marc Weidner, Neuropsychologische Behandlungsverfahren in der Ergotherapie – Grundlagen, Stand August 2026, PDF-S. 63",
+      "tags": [
+        "Block 1",
+        "Zeitliche Orientierung",
+        "Situative Orientierung"
+      ]
+    },
+    {
+      "recordId": "np-b1-15",
+      "versionId": "np-b1-15:entwurf-1",
+      "centerId": "handeln-steuern-kommunizieren",
+      "centerName": "Handeln, Steuern und Kommunizieren",
+      "topicId": "ergotherapeutische-grundprinzipien",
+      "topicName": "Ergotherapeutische Grundprinzipien",
+      "type": "multiple_choice",
+      "question": "Ein Klient lässt beim Vorbereiten seines Frühstücks regelmäßig Schritte aus. In der Therapie übt er, eine Handlungsfolge selbst festzulegen und zu kontrollieren. Zusätzlich nutzt er eine bebilderte Schrittfolge. Im Therapieraum gelingt ihm das, zu Hause greift er aber kaum auf die Bilder zurück. Welche Aussagen passen zur Situation? Wähle alle zutreffenden Antworten.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Das gezielte Üben der Handlungsplanung und -kontrolle verfolgt einen restitutiven Ansatz.",
+          "correct": true
+        },
+        {
+          "key": "B",
+          "text": "Die bebilderte Schrittfolge ist eine restitutive Maßnahme, weil der Klient beim Benutzen alle Schritte ausführt.",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "Die erfolgreiche Nutzung im Therapieraum zeigt bereits, dass die Strategie in den häuslichen Alltag übertragen wurde.",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "text": "Die Schrittfolge dort zu platzieren und zu erproben, wo der Klient zu Hause frühstückt, unterstützt den Transfer der Kompensationsstrategie.",
+          "correct": true
+        }
+      ],
+      "modelAnswer": "",
+      "alternativeAnswers": "",
+      "explanation": "Das Training zielt auf eine Verbesserung der Handlungssteuerung. Die bebilderte Schrittfolge gleicht die Schwierigkeit durch eine äußere Hilfe aus. Die Erprobung zu Hause zeigt, ob die Hilfe unter den tatsächlichen Alltagsbedingungen zugänglich ist und genutzt wird.",
+      "source": "Marc Weidner, Neuropsychologische Behandlungsverfahren in der Ergotherapie – Grundlagen, Stand August 2026, PDF-S. 8–9",
+      "tags": [
+        "Block 1",
+        "Restitution",
+        "Kompensation",
+        "Alltagstransfer",
+        "Themenzentrenübergreifend"
+      ]
+    }
+  ]
+}
